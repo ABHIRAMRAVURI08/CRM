@@ -7,7 +7,7 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>CRM Login</title>
+    <title>CRM Login page</title>
 
     <!-- Global CSS -->
     <link rel="stylesheet" href="/CRM/css/global.css">
