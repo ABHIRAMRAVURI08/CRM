@@ -1,0 +1,562 @@
+/* =========================================================
+   CRM - SUBMIT REQUEST PAGE
+   File: /CRM/css/submitRequest.css
+   Theme: Dark Navy + Cyan + Glassmorphism
+========================================================= */
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.crm-form-page {
+
+    width: 100%;
+
+    min-height:
+        calc(100vh - 140px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding:
+        2.5rem 1.5rem;
+
+    box-sizing:
+        border-box;
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.crm-form-card {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width:
+        640px;
+
+    padding:
+        2.5rem;
+
+    background:
+        rgba(255, 255, 255, 0.07);
+
+    border:
+        1px solid
+        var(--glass-border);
+
+    border-radius:
+        var(--radius-lg);
+
+    backdrop-filter:
+        blur(28px)
+        saturate(200%);
+
+    -webkit-backdrop-filter:
+        blur(28px)
+        saturate(200%);
+
+    box-shadow:
+        var(--glass-shadow);
+
+    overflow:
+        hidden;
+}
+
+
+/* =========================================================
+   SUBTLE CYAN GLOW
+========================================================= */
+
+.crm-form-card::before {
+
+    content:
+        "";
+
+    position:
+        absolute;
+
+    width:
+        220px;
+
+    height:
+        220px;
+
+    top:
+        -140px;
+
+    right:
+        -80px;
+
+    background:
+        rgba(0, 242, 254, 0.10);
+
+    border-radius:
+        50%;
+
+    filter:
+        blur(70px);
+
+    pointer-events:
+        none;
+}
+
+
+/* =========================================================
+   FORM HEADER
+========================================================= */
+
+.crm-form-header {
+
+    position:
+        relative;
+
+    z-index:
+        1;
+
+    margin-bottom:
+        2rem;
+
+    text-align:
+        left;
+}
+
+
+/* =========================================================
+   FORM TITLE
+========================================================= */
+
+.crm-form-header h1 {
+
+    margin:
+        0 0 0.5rem;
+
+    color:
+        var(--text-primary);
+
+    font-size:
+        1.75rem;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        -0.025em;
+
+    line-height:
+        1.2;
+}
+
+
+/* =========================================================
+   FORM DESCRIPTION
+========================================================= */
+
+.crm-form-header p {
+
+    margin:
+        0;
+
+    color:
+        var(--text-secondary);
+
+    font-size:
+        0.9rem;
+
+    line-height:
+        1.6;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.request-form {
+
+    position:
+        relative;
+
+    z-index:
+        1;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        1.35rem;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        0.5rem;
+}
+
+
+/* =========================================================
+   FORM LABEL
+========================================================= */
+
+.form-group label {
+
+    color:
+        var(--text-secondary);
+
+    font-size:
+        0.72rem;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        0.08em;
+
+    text-transform:
+        uppercase;
+}
+
+
+/* =========================================================
+   FORM CONTROLS
+========================================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width:
+        100%;
+
+    padding:
+        0.82rem 1rem;
+
+    color:
+        var(--text-primary);
+
+    background:
+        rgba(255, 255, 255, 0.05);
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.12);
+
+    border-radius:
+        10px;
+
+    outline:
+        none;
+
+    font-family:
+        inherit;
+
+    font-size:
+        0.9rem;
+
+    line-height:
+        1.5;
+
+    box-sizing:
+        border-box;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+========================================================= */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+
+    color:
+        var(--text-muted);
+
+    opacity:
+        1;
+}
+
+
+/* =========================================================
+   FOCUS STATE
+========================================================= */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    background:
+        rgba(255, 255, 255, 0.08);
+
+    border-color:
+        var(--primary);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(0, 180, 216, 0.16),
+        0 0 18px
+        rgba(0, 242, 254, 0.06);
+}
+
+
+/* =========================================================
+   SELECT
+========================================================= */
+
+.form-group select {
+
+    cursor:
+        pointer;
+}
+
+.form-group select option {
+
+    color:
+        #ffffff;
+
+    background:
+        #0a1329;
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.form-group textarea {
+
+    min-height:
+        120px;
+
+    resize:
+        vertical;
+}
+
+
+/* =========================================================
+   FORM ACTIONS
+========================================================= */
+
+.form-actions {
+
+    display:
+        flex;
+
+    justify-content:
+        flex-end;
+
+    margin-top:
+        0.5rem;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON
+========================================================= */
+
+.login-button {
+
+    min-width:
+        160px;
+
+    padding:
+        0.82rem 1.5rem;
+
+    color:
+        #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--primary-hover)
+        );
+
+    border:
+        1px solid
+        rgba(0, 242, 254, 0.30);
+
+    border-radius:
+        9px;
+
+    font-size:
+        0.88rem;
+
+    font-weight:
+        700;
+
+    cursor:
+        pointer;
+
+    box-shadow:
+        0 8px 22px
+        rgba(0, 180, 216, 0.24);
+
+    transition:
+        all 0.2s ease;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON HOVER
+========================================================= */
+
+.login-button:hover {
+
+    transform:
+        translateY(-2px);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary-light),
+            var(--primary)
+        );
+
+    box-shadow:
+        0 12px 28px
+        rgba(0, 180, 216, 0.35);
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON ACTIVE
+========================================================= */
+
+.login-button:active {
+
+    transform:
+        translateY(0);
+
+    box-shadow:
+        0 6px 15px
+        rgba(0, 180, 216, 0.20);
+}
+
+
+/* =========================================================
+   KEYBOARD ACCESSIBILITY
+========================================================= */
+
+.form-group input:focus-visible,
+.form-group select:focus-visible,
+.form-group textarea:focus-visible,
+.login-button:focus-visible {
+
+    outline:
+        2px solid
+        var(--primary-light);
+
+    outline-offset:
+        2px;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .crm-form-page {
+
+        min-height:
+            auto;
+
+        padding:
+            1.5rem 1rem;
+    }
+
+    .crm-form-card {
+
+        padding:
+            1.5rem;
+
+        border-radius:
+            14px;
+    }
+
+    .crm-form-header {
+
+        margin-bottom:
+            1.5rem;
+    }
+
+    .crm-form-header h1 {
+
+        font-size:
+            1.5rem;
+    }
+
+    .form-actions {
+
+        width:
+            100%;
+    }
+
+    .login-button {
+
+        width:
+            100%;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL SCREENS
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .crm-form-page {
+
+        padding:
+            1rem 0.75rem;
+    }
+
+    .crm-form-card {
+
+        padding:
+            1.25rem;
+    }
+
+    .crm-form-header h1 {
+
+        font-size:
+            1.4rem;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+
+        font-size:
+            0.85rem;
+    }
+}

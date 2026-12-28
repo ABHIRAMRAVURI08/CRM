@@ -1,0 +1,1144 @@
+/* =========================================================
+   CRM GLOBAL DESIGN SYSTEM & NAVIGATION
+   Theme: Dark Navy + Cyan + White Glassmorphism
+========================================================= */
+
+
+/* =========================================================
+   DESIGN TOKENS
+========================================================= */
+
+:root {
+
+  /* -------------------------------------------------------
+     BACKGROUND
+  ------------------------------------------------------- */
+
+  --bg-dark: #040814;
+
+  --bg-gradient:
+    radial-gradient(
+      circle at 50% 0%,
+      #0a1329 0%,
+      #040814 100%
+    );
+
+  --bg-accent:
+    radial-gradient(
+      circle at 100% 20%,
+      rgba(0, 180, 216, 0.08) 0%,
+      transparent 40%
+    );
+
+
+  /* -------------------------------------------------------
+     PRIMARY CYAN / TEAL
+  ------------------------------------------------------- */
+
+  --primary: #00b4d8;
+  --primary-hover: #0096c7;
+  --primary-light: #00f2fe;
+
+  --primary-glow: rgba(0, 242, 254, 0.25);
+  --primary-soft: rgba(0, 180, 216, 0.12);
+  --primary-border: rgba(0, 242, 254, 0.35);
+
+
+  /* -------------------------------------------------------
+     TEXT
+  ------------------------------------------------------- */
+
+  --text-primary: #ffffff;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+
+  /* -------------------------------------------------------
+     GLASSMORPHISM
+  ------------------------------------------------------- */
+
+  --glass-bg: rgba(255, 255, 255, 0.08);
+
+  --glass-bg-hover:
+    rgba(255, 255, 255, 0.14);
+
+  --glass-border:
+    rgba(255, 255, 255, 0.18);
+
+  --glass-border-light:
+    rgba(255, 255, 255, 0.25);
+
+  --glass-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.60),
+    inset 0 1px 1px rgba(255, 255, 255, 0.25);
+
+  --glass-blur: blur(28px);
+
+
+  /* -------------------------------------------------------
+     ACTION COLORS
+  ------------------------------------------------------- */
+
+  --edit-bg:
+    rgba(56, 189, 248, 0.12);
+
+  --edit-border:
+    rgba(56, 189, 248, 0.40);
+
+  --edit-text:
+    #38bdf8;
+
+
+  --delete-bg:
+    rgba(244, 63, 94, 0.12);
+
+  --delete-border:
+    rgba(244, 63, 94, 0.40);
+
+  --delete-text:
+    #f43f5e;
+
+
+  /* -------------------------------------------------------
+     SUCCESS
+  ------------------------------------------------------- */
+
+  --success-bg:
+    rgba(34, 197, 94, 0.12);
+
+  --success-border:
+    rgba(34, 197, 94, 0.35);
+
+  --success-text:
+    #4ade80;
+
+
+  /* -------------------------------------------------------
+     LAYOUT
+  ------------------------------------------------------- */
+
+  --radius-lg: 16px;
+  --radius-md: 8px;
+  --radius-sm: 6px;
+
+
+  /* -------------------------------------------------------
+     FONT
+  ------------------------------------------------------- */
+
+  --font-main:
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+
+
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+*,
+*::before,
+*::after {
+
+  box-sizing: border-box;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+html {
+  min-height: 100%;
+}
+
+body {
+
+  background-color: var(--bg-dark);
+
+  background-image:
+    var(--bg-gradient),
+    var(--bg-accent);
+
+  background-attachment: fixed;
+
+  color: var(--text-primary);
+
+  font-family: var(--font-main);
+
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1.5;
+}
+
+
+/* =========================================================
+   MAIN CRM WRAPPER
+========================================================= */
+
+.crm-page-wrapper {
+
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* =========================================================
+   GLOBAL MAIN CONTENT
+========================================================= */
+
+.crm-main-content {
+
+  flex: 1;
+
+  width: 100%;
+
+  max-width: none;
+
+  margin: 0;
+
+  padding: 0;
+
+  min-width: 0;
+}
+
+
+/* =========================================================
+   GLOBAL GLASS CARD
+========================================================= */
+
+.glass-card {
+
+  background: var(--glass-bg);
+
+  border: 1px solid var(--glass-border);
+
+  backdrop-filter:
+    var(--glass-blur)
+    saturate(200%);
+
+  -webkit-backdrop-filter:
+    var(--glass-blur)
+    saturate(200%);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--glass-shadow);
+}
+
+
+/* =========================================================
+   TOP NAVBAR
+========================================================= */
+
+.crm-top-navbar {
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 900;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  min-height: 64px;
+
+  padding: 0 1.5rem;
+
+  background:
+    rgba(4, 8, 20, 0.78);
+
+  border-bottom:
+    1px solid var(--glass-border);
+
+  backdrop-filter:
+    blur(28px)
+    saturate(180%);
+
+  -webkit-backdrop-filter:
+    blur(28px)
+    saturate(180%);
+}
+
+
+/* =========================================================
+   TOP NAVBAR LEFT
+========================================================= */
+
+.top-navbar-left {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 1rem;
+}
+
+
+/* =========================================================
+   SIDEBAR TOGGLE
+========================================================= */
+
+.sidebar-toggle-btn {
+
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--text-secondary);
+
+  background:
+    rgba(255, 255, 255, 0.05);
+
+  border:
+    1px solid var(--glass-border);
+
+  border-radius:
+    var(--radius-md);
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+}
+
+.sidebar-toggle-btn:hover {
+
+  color: var(--primary-light);
+
+  background:
+    var(--primary-soft);
+
+  border-color:
+    var(--primary-border);
+
+  box-shadow:
+    0 0 12px
+    rgba(0, 242, 254, 0.10);
+}
+
+
+/* =========================================================
+   TOP PAGE TITLE
+========================================================= */
+
+.top-page-title {
+
+  color: var(--text-white);
+
+  font-size: 1rem;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   TOP USER AREA
+========================================================= */
+
+.top-navbar-user {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.75rem;
+}
+
+
+/* =========================================================
+   TOP USER AVATAR
+========================================================= */
+
+.top-user-avatar {
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--primary),
+      #0077b6
+    );
+
+  border-radius: 50%;
+
+  font-size: 0.85rem;
+
+  font-weight: 700;
+
+  box-shadow:
+    0 4px 16px
+    rgba(0, 180, 216, 0.35);
+}
+
+
+/* =========================================================
+   TOP USER INFORMATION
+========================================================= */
+
+.top-user-info {
+
+  text-align: right;
+}
+
+.top-user-info strong {
+
+  display: block;
+
+  color: var(--text-primary);
+
+  font-size: 0.82rem;
+}
+
+.top-user-info span {
+
+  display: block;
+
+  color: var(--text-muted);
+
+  font-size: 0.7rem;
+}
+
+
+/* =========================================================
+   LOGOUT BUTTON
+========================================================= */
+
+.crm-top-navbar .btn-logout {
+
+  width: 34px;
+  height: 34px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-left: 0.5rem;
+
+  color: var(--text-secondary);
+
+  background:
+    rgba(255, 255, 255, 0.05);
+
+  border:
+    1px solid var(--glass-border);
+
+  border-radius:
+    var(--radius-md);
+
+  text-decoration: none;
+
+  transition:
+    all 0.2s ease;
+}
+
+.crm-top-navbar .btn-logout:hover {
+
+  color: var(--delete-text);
+
+  background:
+    var(--delete-bg);
+
+  border-color:
+    var(--delete-border);
+
+  box-shadow:
+    0 0 12px
+    rgba(244, 63, 94, 0.15);
+}
+
+
+/* =========================================================
+   SIDEBAR OVERLAY
+========================================================= */
+
+.crm-sidebar-overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 999;
+
+  background:
+    rgba(2, 6, 23, 0.72);
+
+  backdrop-filter:
+    blur(8px);
+
+  -webkit-backdrop-filter:
+    blur(8px);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+}
+
+.crm-sidebar-overlay.overlay-visible {
+
+  opacity: 1;
+
+  visibility: visible;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.crm-sidebar {
+
+  position: fixed;
+
+  top: 0;
+  left: -280px;
+
+  width: 280px;
+  height: 100vh;
+
+  z-index: 1000;
+
+  display: flex;
+
+  flex-direction: column;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(10, 19, 41, 0.98),
+      rgba(4, 8, 20, 0.98)
+    );
+
+  border-right:
+    1px solid var(--glass-border);
+
+  backdrop-filter:
+    blur(28px)
+    saturate(180%);
+
+  -webkit-backdrop-filter:
+    blur(28px)
+    saturate(180%);
+
+  box-shadow:
+    15px 0 40px
+    rgba(0, 0, 0, 0.45);
+
+  transition:
+    left 0.3s ease;
+}
+
+.crm-sidebar.sidebar-open {
+
+  left: 0;
+}
+
+
+/* =========================================================
+   SIDEBAR HEADER
+========================================================= */
+
+.crm-sidebar-header {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 1.25rem;
+
+  border-bottom:
+    1px solid var(--glass-border);
+}
+
+
+/* =========================================================
+   SIDEBAR BRAND
+========================================================= */
+
+.crm-sidebar-brand {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.75rem;
+
+  color: var(--text-primary);
+
+  font-size: 1.1rem;
+
+  font-weight: 800;
+}
+
+
+/* =========================================================
+   BRAND MARK
+========================================================= */
+
+.crm-brand-mark {
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--primary),
+      #0077b6
+    );
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 6px 18px
+    rgba(0, 180, 216, 0.30);
+}
+
+
+/* =========================================================
+   SIDEBAR CLOSE BUTTON
+========================================================= */
+
+.sidebar-close-btn {
+
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: var(--text-muted);
+
+  background:
+    rgba(255, 255, 255, 0.05);
+
+  border:
+    1px solid var(--glass-border);
+
+  border-radius:
+    var(--radius-sm);
+
+  cursor: pointer;
+
+  transition:
+    all 0.2s ease;
+}
+
+.sidebar-close-btn:hover {
+
+  color: var(--text-primary);
+
+  background:
+    var(--primary-soft);
+
+  border-color:
+    var(--primary-border);
+}
+
+
+/* =========================================================
+   SIDEBAR USER
+========================================================= */
+
+.sidebar-user {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.75rem;
+
+  margin: 1rem;
+
+  padding: 0.85rem;
+
+  background:
+    rgba(255, 255, 255, 0.045);
+
+  border:
+    1px solid var(--glass-border);
+
+  border-radius:
+    12px;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.sidebar-user:hover {
+
+  background:
+    rgba(255, 255, 255, 0.07);
+
+  border-color:
+    var(--glass-border-light);
+}
+
+
+/* =========================================================
+   SIDEBAR USER AVATAR
+========================================================= */
+
+.sidebar-user-avatar {
+
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--primary),
+      #0077b6
+    );
+
+  border-radius: 50%;
+
+  font-size: 0.85rem;
+
+  font-weight: 700;
+
+  box-shadow:
+    0 4px 12px
+    rgba(0, 180, 216, 0.25);
+}
+
+
+/* =========================================================
+   SIDEBAR USER INFO
+========================================================= */
+
+.sidebar-user-info {
+
+  min-width: 0;
+}
+
+.sidebar-user-info strong {
+
+  display: block;
+
+  overflow: hidden;
+
+  color: var(--text-primary);
+
+  font-size: 0.85rem;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.sidebar-user-info span {
+
+  display: block;
+
+  overflow: hidden;
+
+  color: var(--text-muted);
+
+  font-size: 0.72rem;
+
+  white-space: nowrap;
+
+  text-overflow: ellipsis;
+}
+
+.sidebar-user-info small {
+
+  display: block;
+
+  margin-top: 2px;
+
+  color: var(--primary-light);
+
+  font-size: 0.65rem;
+
+  font-weight: 700;
+
+  letter-spacing: 0.05em;
+}
+
+
+/* =========================================================
+   SIDEBAR NAVIGATION
+========================================================= */
+
+.crm-sidebar-navigation {
+
+  flex: 1;
+
+  overflow-y: auto;
+
+  padding: 0.5rem 0.85rem;
+}
+
+
+/* =========================================================
+   SIDEBAR SECTION TITLES
+========================================================= */
+
+.sidebar-section-title {
+
+  margin:
+    1rem 0.65rem 0.45rem;
+
+  color:
+    var(--text-muted);
+
+  font-size:
+    0.68rem;
+
+  font-weight:
+    800;
+
+  letter-spacing:
+    0.1em;
+
+  text-transform:
+    uppercase;
+}
+
+.admin-section-title {
+
+  color:
+    var(--primary-light);
+}
+
+
+/* =========================================================
+   SIDEBAR NAV ITEM
+========================================================= */
+
+.sidebar-nav-item {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.75rem;
+
+  margin-bottom: 0.25rem;
+
+  padding: 0.7rem 0.8rem;
+
+  color:
+    var(--text-secondary);
+
+  border:
+    1px solid transparent;
+
+  border-radius:
+    10px;
+
+  text-decoration:
+    none;
+
+  font-size:
+    0.88rem;
+
+  font-weight:
+    600;
+
+  transition:
+    all 0.2s ease;
+}
+
+
+/* =========================================================
+   SIDEBAR ICON
+========================================================= */
+
+.sidebar-nav-item i {
+
+  color:
+    var(--text-muted);
+
+  font-size:
+    1rem;
+
+  transition:
+    color 0.2s ease;
+}
+
+
+/* =========================================================
+   SIDEBAR HOVER
+========================================================= */
+
+.sidebar-nav-item:hover {
+
+  color:
+    var(--text-primary);
+
+  background:
+    rgba(0, 180, 216, 0.08);
+
+  border-color:
+    rgba(0, 242, 254, 0.12);
+
+  transform:
+    translateX(2px);
+}
+
+.sidebar-nav-item:hover i {
+
+  color:
+    var(--primary-light);
+}
+
+
+/* =========================================================
+   SIDEBAR ACTIVE
+========================================================= */
+
+.sidebar-nav-item.active {
+
+  color:
+    var(--text-primary);
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 180, 216, 0.18),
+      rgba(0, 180, 216, 0.04)
+    );
+
+  border-color:
+    rgba(0, 242, 254, 0.22);
+
+  box-shadow:
+    inset 2px 0 0
+    var(--primary-light);
+}
+
+.sidebar-nav-item.active i {
+
+  color:
+    var(--primary-light);
+}
+
+
+/* =========================================================
+   SIDEBAR FOOTER
+========================================================= */
+
+.crm-sidebar-footer {
+
+  padding: 1rem;
+
+  border-top:
+    1px solid var(--glass-border);
+}
+
+
+/* =========================================================
+   SIDEBAR LOGOUT
+========================================================= */
+
+.sidebar-logout {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.7rem;
+
+  width: 100%;
+
+  padding: 0.75rem;
+
+  color:
+    #fda4af;
+
+  background:
+    var(--delete-bg);
+
+  border:
+    1px solid var(--delete-border);
+
+  border-radius:
+    10px;
+
+  text-decoration:
+    none;
+
+  font-size:
+    0.86rem;
+
+  font-weight:
+    600;
+
+  transition:
+    all 0.2s ease;
+}
+
+.sidebar-logout:hover {
+
+  color:
+    #fecaca;
+
+  background:
+    rgba(244, 63, 94, 0.22);
+
+  border-color:
+    var(--delete-text);
+
+  box-shadow:
+    0 0 12px
+    rgba(244, 63, 94, 0.12);
+}
+
+
+/* =========================================================
+   GLOBAL FOOTER
+========================================================= */
+
+.crm-global-footer {
+
+  margin-top:
+    auto;
+
+  padding:
+    1.25rem 2rem;
+
+  font-size:
+    0.8rem;
+
+  color:
+    var(--text-muted);
+
+  border-top:
+    1px solid var(--glass-border);
+
+  background:
+    rgba(4, 8, 20, 0.80);
+
+  backdrop-filter:
+    blur(28px);
+
+  -webkit-backdrop-filter:
+    blur(28px);
+
+  text-align:
+    center;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+.crm-sidebar-navigation::-webkit-scrollbar {
+
+  width: 5px;
+}
+
+.crm-sidebar-navigation::-webkit-scrollbar-track {
+
+  background:
+    transparent;
+}
+
+.crm-sidebar-navigation::-webkit-scrollbar-thumb {
+
+  background:
+    rgba(0, 242, 254, 0.20);
+
+  border-radius:
+    10px;
+}
+
+.crm-sidebar-navigation::-webkit-scrollbar-thumb:hover {
+
+  background:
+    rgba(0, 242, 254, 0.35);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 767.98px) {
+
+  .crm-top-navbar {
+
+    padding:
+      0 1rem;
+  }
+
+  .top-user-info {
+
+    display:
+      none;
+  }
+
+  .crm-main-content {
+
+    padding:
+      1rem;
+  }
+
+  .top-page-title {
+
+    font-size:
+      0.9rem;
+  }
+
+}

@@ -1,0 +1,24 @@
+==================================================
+DateTime    : 2026-11-08 22:13:39
+Username    : 
+User ID     : 0
+IP          : 0:0:0:0:0:0:0:1
+Action      : PASSWORD_RESET_LOOKUP
+Description : Password reset requested for email likhil@gmail.com
+==================================================
+==================================================
+DateTime    : 2026-11-08 22:13:39
+Username    : 
+User ID     : 0
+IP          : 0:0:0:0:0:0:0:1
+Action      : SAVE_PASSWORD_RESET_OTP
+Description : Password reset OTP generated for user ID 11
+==================================================
+==================================================
+DateTime    : 2026-11-08 22:14:12
+Username    : 
+User ID     : 0
+IP          : 0:0:0:0:0:0:0:1
+Action      : CHECK_PASSWORD_RESET_OTP
+Description : Password reset OTP checked for email likhil@gmail.com
+==================================================

@@ -1,0 +1,152 @@
+==================================================
+DateTime    : 2026-11-15 17:38:27
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-11-15 17:38:27
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 18:19:46
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USER_STATISTICS
+Description : User Abhiram Ravuri viewed the user statistics
+==================================================
+==================================================
+DateTime    : 2026-11-15 18:19:46
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : COUNT_USERS
+Description : User Abhiram Ravuri counted users (search: , role: all)
+==================================================
+==================================================
+DateTime    : 2026-11-15 18:19:46
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS_PAGE
+Description : User Abhiram Ravuri viewed a page of users (search: , role: all)
+==================================================
+==================================================
+DateTime    : 2026-11-15 18:19:46
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Viewed registered users page
+==================================================
+==================================================
+DateTime    : 2026-11-15 18:24:01
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed the profile of user ID 1
+==================================================
+==================================================
+DateTime    : 2026-11-15 18:24:03
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 19:50:53
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-11-15 19:50:53
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 19:51:09
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 19:51:11
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 19:51:22
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 21:20:18
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-11-15 21:20:19
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-11-15 21:20:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : COUNT_ACTIVITY_LOGS
+Description : User Abhiram Ravuri counted activity log records
+==================================================
+==================================================
+DateTime    : 2026-11-15 21:20:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_ACTIVITY_LOGS
+Description : User Abhiram Ravuri viewed the activity logs
+==================================================
+==================================================
+DateTime    : 2026-11-15 21:20:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_ACTIVITY_LOG_ACTIONS
+Description : User Abhiram Ravuri loaded the activity log action filter
+==================================================
+==================================================
+DateTime    : 2026-11-15 21:20:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================

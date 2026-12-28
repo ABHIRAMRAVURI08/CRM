@@ -1,0 +1,120 @@
+==================================================
+DateTime    : 2026-10-17 19:17:53
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-17 19:17:53
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-17 19:17:55
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-17 19:17:59
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:34:51
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:34:51
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:36:37
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:36:59
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:36:59
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE_PICTURE
+Description : User Abhiram Ravuri updated their profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:36:59
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPLOAD_PROFILE_PICTURE
+Description : Uploaded a new profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-17 20:36:59
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-17 21:28:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-17 21:28:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : DELETE_PROFILE_PICTURE
+Description : User Abhiram Ravuri deleted their profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-17 21:28:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : DELETE_PROFILE_PICTURE
+Description : Deleted profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-17 21:28:21
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================

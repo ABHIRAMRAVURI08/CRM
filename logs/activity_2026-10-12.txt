@@ -1,0 +1,1920 @@
+==================================================
+DateTime    : 2026-10-12 14:45:15
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:15
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:35
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:35
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : DELETE_PROFILE_PICTURE
+Description : User Abhiram Ravurii deleted their profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:35
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : DELETE_PROFILE_PICTURE
+Description : Deleted profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:35
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:45
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:45
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE_PICTURE
+Description : User Abhiram Ravurii updated their profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:45
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPLOAD_PROFILE_PICTURE
+Description : Uploaded a new profile picture
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:46
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:57
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:57
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : User Abhiram Ravuri updated their profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:57
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : Updated personal information
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:45:57
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:29
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : User Abhiram Ravurii updated their profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : Updated personal information
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:53
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:53
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : User Abhiram Ravurii updated their profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:53
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : Updated personal information
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:46:53
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:47:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:47:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : User Abhiram Ravurii updated their profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:47:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : Updated personal information
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:47:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:11
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : SUBMIT_REQUEST
+Description : User Abhiram Ravurii submitted request ID 15: testing
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:11
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:22
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:33
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : EDIT_REQUEST
+Description : Edited request #14 - "wsed"
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:33
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:42
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUEST
+Description : User Abhiram Ravurii viewed request ID 12
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:42
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : DELETE_REQUEST
+Description : Deleted request #12 - "wsed"
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:42
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:48:54
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:49:14
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:49:17
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:49:35
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:49:41
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:49:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:49:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:50:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:50:13
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:50:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:50:38
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:50:48
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:50:52
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:51:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:51:58
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:52:02
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:52:12
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:52:17
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:52:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:53:25
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:53:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:53:31
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:54:32
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : CREATE_CUSTOMER
+Description : Customer created: Harshi
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:54:59
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_CUSTOMER
+Description : Customer ID 11 updated: Harshi
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:55:48
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : DELETE_CUSTOMER
+Description : Customer ID 8 deleted.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:58:21
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 14:58:33
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:02:45
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGOUT
+Description : User logged out successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:28:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:28:20
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:28:31
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:30:17
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:30:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:30:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : User Abhiram Ravurii updated their profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:30:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : Updated personal information
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:30:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:30:43
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:31:03
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:31:55
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:32:07
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:36:38
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:36:48
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:36:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:37:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_APPLICATION_STATISTICS
+Description : Administrator viewed the Application Statistics page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:37:25
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:37:48
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:46
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:50
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:50
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:50
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:50
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:52
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:52
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:52
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:53
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:54
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:54
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:54
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:54
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:40:55
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:41:25
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:43:15
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:45:12
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:45:13
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:45:14
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:45:15
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:45:26
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:47:55
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:47:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:47:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:48:00
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:48:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:48:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:48:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:48:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:51:08
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:51:10
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:51:11
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:51:11
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:51:39
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : CREATE_CUSTOMER
+Description : Customer created: ASD
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:51:58
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:52:40
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:52:42
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:53:04
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:53:14
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_APPLICATION_STATISTICS
+Description : Administrator viewed the Application Statistics page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:53:18
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:53:22
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:53:32
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:53:36
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:54:14
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:09
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:13
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:14
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:15
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:16
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:16
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:48
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 15:56:51
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:05
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : User Abhiram Ravurii updated their profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : UPDATE_PROFILE
+Description : Updated personal information
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:24
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:45
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:14:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:15:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:15:41
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:16:00
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:25:18
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:25:57
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:26:09
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:26:25
+Username    : Namaswi
+User ID     : 6
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:26:25
+Username    : Namaswi
+User ID     : 6
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:26:40
+Username    : Namaswi
+User ID     : 6
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGOUT
+Description : User logged out successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:31:16
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:31:17
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:31:18
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:31:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:31:44
+Username    : Namaswi
+User ID     : 6
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 16:31:44
+Username    : Namaswi
+User ID     : 6
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:03:31
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:03:31
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:04:04
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:05:55
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:05:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:05:56
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:06:26
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:26:41
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:26:43
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:03
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:04
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:05
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:05
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:17
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:18
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:20
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:20
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:21
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:21
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:30
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:30
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:27:36
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:28:00
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:28:00
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:28:01
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:28:02
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:28:02
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:22
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravurii viewed a user profile
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_REQUESTS
+Description : User Abhiram Ravurii viewed the request list
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:33
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_LOGS
+Description : Administrator viewed the Activity Logs page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:38
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:42
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:45
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_USERS
+Description : Administrator viewed the user management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:29:50
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_APPLICATION_STATISTICS
+Description : Administrator viewed the Application Statistics page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:18
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:19
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:20
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:20
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:21
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:23
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:23
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:23
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:24
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:27
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:28
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:30
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:30
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:30
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:30
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:44
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:46
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:46
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:46
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:31:47
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:53:29
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:53:33
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:53:33
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:53:34
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:53:34
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 19:53:35
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_CUSTOMERS
+Description : Administrator viewed the customer management page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 20:27:05
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGOUT
+Description : User logged out successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 20:27:12
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-10-12 20:27:12
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-10-12 20:27:14
+Username    : Abhiram Ravurii
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGOUT
+Description : User logged out successfully.
+==================================================

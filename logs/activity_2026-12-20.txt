@@ -1,0 +1,40 @@
+==================================================
+DateTime    : 2026-12-20 11:58:52
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-12-20 11:58:52
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================
+==================================================
+DateTime    : 2026-12-20 11:58:56
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_PROFILE
+Description : User Abhiram Ravuri viewed the profile of user ID 1
+==================================================
+==================================================
+DateTime    : 2026-12-20 16:57:47
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : LOGIN
+Description : User logged in successfully.
+==================================================
+==================================================
+DateTime    : 2026-12-20 16:57:47
+Username    : Abhiram Ravuri
+User ID     : 1
+IP          : 0:0:0:0:0:0:0:1
+Action      : VIEW_HOME
+Description : User viewed the CRM home page.
+==================================================

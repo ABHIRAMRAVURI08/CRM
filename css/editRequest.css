@@ -1,0 +1,527 @@
+/* =========================================================
+   CRM - EDIT REQUEST
+   File: /CRM/css/editRequest.css
+
+   Page-specific styling only.
+   Global navigation is handled by global.css.
+   Theme: Dark Navy + Cyan + Glassmorphism
+   ========================================================= */
+
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+.crm-form-page {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 2.5rem 1.5rem 3rem;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   EDIT REQUEST CARD
+   ========================================================= */
+
+.crm-form-card {
+    position: relative;
+
+    width: 100%;
+    max-width: 760px;
+
+    padding: 2.5rem;
+
+    background: var(--glass-bg);
+
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius-lg);
+
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+
+    box-shadow: var(--glass-shadow);
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   SUBTLE CYAN GLOW
+   ========================================================= */
+
+.crm-form-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: -100px;
+    right: -100px;
+
+    width: 240px;
+    height: 240px;
+
+    background: rgba(0, 242, 254, 0.08);
+
+    border-radius: 50%;
+
+    filter: blur(60px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.crm-form-header {
+    position: relative;
+
+    margin-bottom: 2rem;
+}
+
+.edit-request-label {
+    display: inline-flex;
+    align-items: center;
+
+    margin-bottom: 0.6rem;
+    padding: 0.3rem 0.65rem;
+
+    color: var(--primary-light);
+
+    background: var(--teal-badge-bg);
+
+    border: 1px solid var(--teal-badge-border);
+
+    border-radius: 999px;
+
+    font-size: 0.65rem;
+    font-weight: 800;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.crm-form-header h1 {
+    margin: 0 0 0.5rem;
+
+    color: var(--text-primary);
+
+    font-size: 1.75rem;
+    font-weight: 800;
+
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+}
+
+.crm-form-header p {
+    margin: 0;
+
+    color: var(--text-muted);
+
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.request-form {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 1.4rem;
+}
+
+
+/* =========================================================
+   FORM GROUP
+   ========================================================= */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.55rem;
+}
+
+.form-group label {
+    color: var(--text-secondary);
+
+    font-size: 0.7rem;
+    font-weight: 800;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   INPUT / SELECT / TEXTAREA
+   ========================================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 0.9rem 1rem;
+
+    color: var(--text-primary);
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius-md);
+
+    outline: none;
+
+    font-family: inherit;
+    font-size: 0.88rem;
+
+    box-sizing: border-box;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* =========================================================
+   INPUT / SELECT HEIGHT
+   ========================================================= */
+
+.form-group input,
+.form-group select {
+    height: 52px;
+}
+
+
+/* =========================================================
+   TEXTAREA
+   ========================================================= */
+
+.form-group textarea {
+    min-height: 145px;
+
+    resize: vertical;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+   ========================================================= */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--text-muted);
+    opacity: 0.75;
+}
+
+
+/* =========================================================
+   FOCUS
+   ========================================================= */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    background: rgba(0, 180, 216, 0.06);
+
+    border-color: var(--primary);
+
+    box-shadow:
+        0 0 0 3px var(--primary-glow);
+}
+
+
+/* =========================================================
+   SELECT
+   ========================================================= */
+
+.form-group select {
+    cursor: pointer;
+}
+
+.form-group select option {
+    color: var(--text-primary);
+    background: var(--bg-dark);
+}
+
+
+/* =========================================================
+   ACTION BUTTON AREA
+   ========================================================= */
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 0.75rem;
+
+    margin-top: 0.35rem;
+    padding-top: 0.5rem;
+}
+
+
+/* =========================================================
+   BUTTON BASE
+   ========================================================= */
+
+.edit-button {
+    min-width: 145px;
+    height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 0.5rem;
+
+    padding: 0 1.25rem;
+
+    border-radius: var(--radius-md);
+
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        color 0.2s ease;
+}
+
+.edit-button i {
+    font-size: 0.9rem;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.edit-back-button {
+    color: var(--text-secondary);
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid var(--glass-border);
+}
+
+.edit-back-button:hover {
+    color: var(--text-primary);
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border-color: var(--glass-border-light);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   SAVE BUTTON
+   ========================================================= */
+
+.edit-save-button {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--primary-hover)
+        );
+
+    border: 1px solid var(--primary-border);
+
+    box-shadow:
+        0 8px 20px var(--primary-glow);
+}
+
+.edit-save-button:hover {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary-light),
+            var(--primary)
+        );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 28px var(--primary-glow);
+}
+
+.edit-save-button:active,
+.edit-back-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+   ========================================================= */
+
+.edit-error-message {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 0.6rem;
+
+    margin-bottom: 1.5rem;
+    padding: 0.85rem 1rem;
+
+    color: #fca5a5;
+
+    background: var(--delete-bg);
+
+    border: 1px solid var(--delete-border);
+
+    border-radius: var(--radius-md);
+
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.edit-error-message i {
+    margin-top: 2px;
+
+    color: var(--delete-text);
+}
+
+
+/* =========================================================
+   FOCUS ACCESSIBILITY
+   ========================================================= */
+
+.edit-button:focus-visible {
+    outline: none;
+
+    box-shadow:
+        0 0 0 3px var(--primary-glow);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 767.98px) {
+
+    .crm-form-page {
+        padding:
+            1.75rem
+            1rem
+            2.5rem;
+    }
+
+    .crm-form-card {
+        padding: 2rem;
+
+        border-radius: 17px;
+    }
+
+    .crm-form-header h1 {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .crm-form-page {
+        min-height: auto;
+
+        padding:
+            1.25rem
+            0.75rem
+            2rem;
+    }
+
+    .crm-form-card {
+        padding: 1.5rem;
+
+        border-radius: 15px;
+    }
+
+    .crm-form-header {
+        margin-bottom: 1.5rem;
+    }
+
+    .crm-form-header h1 {
+        font-size: 1.35rem;
+    }
+
+    .crm-form-header p {
+        font-size: 0.82rem;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+
+        gap: 0.65rem;
+    }
+
+    .edit-button {
+        width: 100%;
+        min-width: 0;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .crm-form-card {
+        padding: 1.25rem;
+    }
+
+    .request-form {
+        gap: 1.15rem;
+    }
+
+    .form-group input,
+    .form-group select {
+        height: 49px;
+    }
+
+    .form-group textarea {
+        min-height: 125px;
+    }
+}

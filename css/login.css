@@ -1,0 +1,557 @@
+/* =========================================================
+   CRM LOGIN PAGE
+   Theme: Dark Navy + Cyan + Glassmorphism
+========================================================= */
+
+
+/* =========================================================
+   LOGIN PAGE BACKGROUND
+========================================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    background: var(--bg-gradient) !important;
+
+    color: var(--text-primary);
+
+    font-family:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        sans-serif;
+}
+
+
+/* =========================================================
+   LOGIN CONTAINER
+========================================================= */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LOGIN CARD
+========================================================= */
+
+.login-card {
+    position: relative;
+
+    width: 100%;
+    max-width: 430px;
+
+    padding: 40px;
+
+    background: var(--glass-bg) !important;
+
+    border: 1px solid var(--glass-border) !important;
+    border-radius: var(--radius-lg);
+
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+
+    box-shadow: var(--glass-shadow);
+
+    color: var(--text-primary);
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* Decorative cyan glow */
+
+.login-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    top: -120px;
+    right: -100px;
+
+    background: rgba(0, 242, 254, 0.08);
+
+    border-radius: 50%;
+
+    filter: blur(60px);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   LOGIN HEADER
+========================================================= */
+
+.login-header {
+    position: relative;
+    z-index: 1;
+
+    text-align: center;
+
+    margin-bottom: 32px;
+}
+
+.login-header h1 {
+    margin: 0 0 8px;
+
+    font-size: 30px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+
+    color: var(--text-primary);
+}
+
+.login-header p {
+    margin: 0;
+
+    color: var(--text-muted);
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   CRM BRAND
+========================================================= */
+
+.login-header .brand,
+.login-brand {
+    color: var(--primary-light);
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   LOGIN FORM
+========================================================= */
+
+.login-form,
+form {
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.login-form .form-group,
+.form-group,
+.mb-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: 100%;
+
+    margin-bottom: 20px;
+}
+
+.login-form label,
+.form-group label,
+label {
+    display: block;
+
+    width: 100%;
+
+    text-align: left;
+
+    margin-bottom: 8px;
+
+    color: var(--text-secondary) !important;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   INPUT FIELDS
+========================================================= */
+
+.login-form input,
+.form-group input,
+.form-control,
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100% !important;
+
+    box-sizing: border-box !important;
+
+    height: 46px;
+
+    padding: 0 15px;
+
+    background: rgba(255, 255, 255, 0.05) !important;
+
+    border: 1px solid var(--glass-border) !important;
+
+    border-radius: var(--radius-md) !important;
+
+    color: var(--text-primary) !important;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* Placeholder */
+
+.login-form input::placeholder,
+input::placeholder {
+    color: var(--text-muted) !important;
+}
+
+
+/* Hover */
+
+.login-form input:hover,
+input:hover {
+    border-color: var(--glass-border-light) !important;
+}
+
+
+/* Focus */
+
+.login-form input:focus,
+input:focus {
+    border-color: var(--primary) !important;
+
+    background: var(--primary-soft) !important;
+
+    box-shadow:
+        0 0 0 3px var(--primary-glow),
+        0 0 18px var(--primary-glow) !important;
+}
+
+
+/* =========================================================
+   BROWSER AUTOFILL FIX
+========================================================= */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+
+    -webkit-text-fill-color: var(--text-primary) !important;
+
+    -webkit-box-shadow:
+        0 0 0 1000px #07101f inset !important;
+
+    box-shadow:
+        0 0 0 1000px #07101f inset !important;
+
+    transition:
+        background-color 5000s ease-in-out 0s;
+}
+/* =========================================================
+   FORGOT PASSWORD LINK
+========================================================= */
+
+.forgot-password,
+.forgot-password:visited,
+a.forgot-password {
+    display: block;
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 22px;
+    text-align: right;
+
+    color: #00f2fe !important;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.forgot-password:hover,
+a.forgot-password:hover {
+    color: #00b4d8 !important;
+    text-decoration: underline;
+}
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.login-button,
+.btn-primary,
+button[type="submit"] {
+    position: relative;
+    z-index: 1;
+
+    width: 100% !important;
+
+    height: 48px;
+
+    padding: 0 18px;
+
+    border: 1px solid var(--primary-border) !important;
+
+    border-radius: var(--radius-md) !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary),
+            var(--primary-hover)
+        ) !important;
+
+    color: #ffffff !important;
+
+    font-family: inherit;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px var(--primary-glow) !important;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.login-button:hover,
+button[type="submit"]:hover {
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary-light),
+            var(--primary)
+        ) !important;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 10px 26px var(--primary-glow) !important;
+}
+
+.login-button:active,
+button[type="submit"]:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   REGISTER SECTION
+========================================================= */
+
+.register-link {
+    position: relative;
+    z-index: 1;
+
+    margin-top: 25px;
+
+    text-align: center;
+
+    color: var(--text-muted);
+
+    font-size: 14px;
+}
+
+.register-link a,
+.register-link a:visited {
+    color: var(--primary-light) !important;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.register-link a:hover {
+    color: var(--primary) !important;
+
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+========================================================= */
+
+.login-error,
+.error-message {
+    position: relative;
+    z-index: 1;
+
+    margin-bottom: 18px;
+
+    padding: 11px 14px;
+
+    background: var(--delete-bg);
+
+    border: 1px solid var(--delete-border);
+
+    border-radius: var(--radius-sm);
+
+    color: var(--delete-text);
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   SUCCESS MESSAGE
+========================================================= */
+
+.login-success,
+.success-message {
+    position: relative;
+    z-index: 1;
+
+    margin-bottom: 18px;
+
+    padding: 11px 14px;
+
+    background: rgba(34, 197, 94, 0.10);
+
+    border: 1px solid rgba(34, 197, 94, 0.28);
+
+    border-radius: var(--radius-sm);
+
+    color: #86efac;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CARD TOP ACCENT
+========================================================= */
+
+.login-card::before {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    margin: -40px auto 30px;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--primary),
+            var(--primary-light)
+        );
+
+    box-shadow:
+        0 0 18px var(--primary-glow);
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 576px) {
+
+    .login-container {
+        padding: 20px 15px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
+
+        border-radius: var(--radius-lg);
+    }
+
+    .login-header {
+        margin-bottom: 26px;
+    }
+
+    .login-header h1 {
+        font-size: 26px;
+    }
+
+    .login-header p {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL SCREENS
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .login-card {
+        padding: 26px 18px;
+    }
+
+    .login-header h1 {
+        font-size: 24px;
+    }
+}
+/* FIX FORGOT PASSWORD LINK COLOR */
+
+.forgot-password a,
+.forgot-password a:link,
+.forgot-password a:visited {
+    color: #00f2fe !important;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: color 0.2s ease;
+}
+
+.forgot-password a:hover,
+.forgot-password a:active {
+    color: #00b4d8 !important;
+    text-decoration: underline !important;
+}

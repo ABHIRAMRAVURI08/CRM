@@ -1,0 +1,610 @@
+/* =========================================================
+   CRM HOME PAGE
+   Theme: Dark Navy + Cyan + Glassmorphism
+========================================================= */
+
+/* =========================================================
+   PAGE CONTAINERS
+========================================================= */
+
+.HOME-welcome,
+.HOME-stats,
+.HOME-section {
+    width: 100%;
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   WELCOME SECTION
+========================================================= */
+
+.HOME-welcome {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+    padding: 2.5rem;
+
+    box-sizing: border-box;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        rgba(0, 180, 216, 0.14),
+        rgba(255, 255, 255, 0.045)
+    );
+
+    border: 1px solid rgba(0, 242, 254, 0.20);
+    border-radius: 18px;
+
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.10);
+}
+
+.HOME-welcome::before {
+    content: "";
+    position: absolute;
+    top: -140px;
+    right: 70px;
+
+    width: 260px;
+    height: 260px;
+
+    background: rgba(0, 242, 254, 0.12);
+    border-radius: 50%;
+    filter: blur(75px);
+
+    pointer-events: none;
+}
+
+.welcome-text {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+}
+
+.welcome-label {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+
+    color: var(--primary-light);
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.welcome-text h1 {
+    margin: 0;
+
+    color: var(--text-primary);
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    overflow-wrap: anywhere;
+}
+
+.welcome-text p {
+    max-width: 650px;
+    margin: 0.75rem 0 0;
+
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   NEW REQUEST BUTTON
+========================================================= */
+
+.HOME-primary-btn {
+    position: relative;
+    z-index: 1;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+
+    flex-shrink: 0;
+    padding: 0.8rem 1.25rem;
+
+    color: #06111c;
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-light)
+    );
+
+    border: 1px solid rgba(0, 242, 254, 0.45);
+    border-radius: 9px;
+
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 800;
+
+    box-shadow: 0 8px 24px rgba(0, 180, 216, 0.22);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        filter 0.2s ease;
+}
+
+.HOME-primary-btn:hover {
+    color: #06111c;
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+
+    box-shadow: 0 12px 30px rgba(0, 242, 254, 0.24);
+}
+
+.HOME-primary-btn:focus-visible {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 4px;
+}
+
+/* =========================================================
+   STATISTICS GRID
+========================================================= */
+
+.HOME-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+
+    margin-bottom: 2.5rem;
+}
+
+.HOME-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    min-width: 0;
+    padding: 1.25rem;
+    box-sizing: border-box;
+
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+
+    backdrop-filter: blur(20px) saturate(150%);
+    -webkit-backdrop-filter: blur(20px) saturate(150%);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.25),
+        inset 0 1px 1px rgba(255, 255, 255, 0.07);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.HOME-stat-card:hover {
+    transform: translateY(-3px);
+    background: rgba(0, 180, 216, 0.075);
+    border-color: rgba(0, 242, 254, 0.25);
+}
+
+/* =========================================================
+   STAT ICONS
+========================================================= */
+
+.stat-icon,
+.quick-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    color: var(--primary-light);
+    background: rgba(0, 180, 216, 0.12);
+    border: 1px solid rgba(0, 242, 254, 0.22);
+    border-radius: 12px;
+}
+
+.stat-icon {
+    width: 46px;
+    height: 46px;
+    font-size: 1.1rem;
+}
+
+.stat-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.stat-content span {
+    display: block;
+    margin-bottom: 0.2rem;
+
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.stat-content strong {
+    display: block;
+    overflow: hidden;
+
+    color: var(--text-primary);
+    font-size: 1rem;
+    font-weight: 700;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.stat-content small {
+    display: block;
+    margin-top: 0.2rem;
+    overflow: hidden;
+
+    color: var(--text-secondary);
+    font-size: 0.7rem;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/* =========================================================
+   QUICK ACCESS SECTION
+========================================================= */
+
+.HOME-section {
+    margin-bottom: 2.5rem;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+
+    margin-bottom: 1rem;
+}
+
+.section-heading span {
+    display: block;
+    margin-bottom: 0.35rem;
+
+    color: var(--primary-light);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    margin: 0;
+
+    color: var(--text-primary);
+    font-size: 1.35rem;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+/* =========================================
+   QUICK ACCESS DASHBOARD GRID
+========================================= */
+
+.quick-access-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* Keep every card within a single grid column */
+.quick-access-card {
+    grid-column: auto;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Prevent the admin Customer Management card
+   from spanning the full row */
+.quick-access-card.admin-card {
+    grid-column: auto;
+}
+
+/* Tablet: two equal columns */
+@media (max-width: 1000px) {
+    .quick-access-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Mobile: one column */
+@media (max-width: 767.98px) {
+    .quick-access-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+}
+
+/* =========================================================
+   QUICK ACCESS CARDS
+========================================================= */
+
+.quick-access-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    min-width: 0;
+    min-height: 135px;
+    padding: 1.25rem;
+    box-sizing: border-box;
+
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.055);
+
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+
+    backdrop-filter: blur(20px) saturate(150%);
+    -webkit-backdrop-filter: blur(20px) saturate(150%);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.25),
+        inset 0 1px 1px rgba(255, 255, 255, 0.07);
+
+    text-decoration: none;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.quick-access-card:hover {
+    color: var(--text-primary);
+    transform: translateY(-4px);
+
+    background: rgba(0, 180, 216, 0.075);
+    border-color: rgba(0, 242, 254, 0.28);
+
+    box-shadow:
+        0 18px 38px rgba(0, 0, 0, 0.32),
+        0 0 18px rgba(0, 180, 216, 0.06);
+}
+
+.quick-access-card:focus-visible {
+    outline: 2px solid var(--primary-light);
+    outline-offset: 3px;
+}
+
+/* =========================================================
+   QUICK CARD ICON
+========================================================= */
+
+.quick-card-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.1rem;
+}
+
+.quick-access-card:hover .quick-card-icon {
+    background: rgba(0, 180, 216, 0.18);
+    border-color: rgba(0, 242, 254, 0.38);
+}
+
+/* =========================================================
+   QUICK CARD TEXT
+========================================================= */
+
+.quick-card-content {
+    min-width: 0;
+    flex: 1;
+}
+
+.quick-card-content h3 {
+    margin: 0 0 0.35rem;
+
+    color: var(--text-primary);
+    font-size: 0.98rem;
+    font-weight: 700;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.quick-card-content p {
+    margin: 0;
+
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   CARD ARROW
+========================================================= */
+
+.quick-card-arrow {
+    flex-shrink: 0;
+
+    color: var(--text-muted);
+    font-size: 0.9rem;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.quick-access-card:hover .quick-card-arrow {
+    color: var(--primary-light);
+    transform: translateX(4px);
+}
+
+/* =========================================================
+   ADMIN CARDS AND BADGE
+========================================================= */
+
+.quick-access-card.admin-card {
+    border-color: rgba(0, 242, 254, 0.16);
+}
+
+.admin-badge {
+    display: inline-flex;
+    align-items: center;
+
+    margin-bottom: 0.35rem;
+    padding: 0.16rem 0.45rem;
+
+    color: var(--primary-light);
+    background: rgba(0, 242, 254, 0.09);
+
+    border: 1px solid rgba(0, 242, 254, 0.24);
+    border-radius: 5px;
+
+    font-size: 0.55rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+/* Preserve existing CFM classes but standardize the theme. */
+
+.stat-icon.purple,
+.stat-icon.blue,
+.stat-icon.green,
+.stat-icon.orange,
+.stat-icon.pink,
+.quick-card-icon.purple,
+.quick-card-icon.blue,
+.quick-card-icon.green,
+.quick-card-icon.orange,
+.quick-card-icon.pink {
+    color: var(--primary-light);
+    background: rgba(0, 180, 216, 0.12);
+    border-color: rgba(0, 242, 254, 0.22);
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+    .HOME-welcome {
+        padding: 2rem;
+    }
+
+    .HOME-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .quick-access-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767.98px) {
+    .HOME-welcome {
+        flex-direction: column;
+        align-items: flex-start;
+
+        margin-top: 1rem;
+        padding: 1.5rem;
+    }
+
+    .HOME-primary-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .HOME-stats {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.75rem;
+        margin-bottom: 2rem;
+    }
+
+    .HOME-stat-card {
+        padding: 1rem;
+    }
+
+    .quick-access-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.75rem;
+    }
+
+    .quick-access-card {
+        min-height: 115px;
+        padding: 1rem;
+    }
+
+    .section-heading h2 {
+        font-size: 1.15rem;
+    }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+    .HOME-welcome {
+        padding: 1.2rem;
+    }
+
+    .welcome-text h1 {
+        font-size: 1.65rem;
+    }
+
+    .stat-icon,
+    .quick-card-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .HOME-stat-card,
+    .quick-access-card {
+        gap: 0.75rem;
+    }
+
+    .quick-card-content h3 {
+        font-size: 0.92rem;
+    }
+}
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .HOME-primary-btn,
+    .HOME-stat-card,
+    .quick-access-card,
+    .quick-card-icon,
+    .quick-card-arrow {
+        transition: none;
+    }
+
+    .HOME-primary-btn:hover,
+    .HOME-stat-card:hover,
+    .quick-access-card:hover {
+        transform: none;
+    }
+}

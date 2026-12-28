@@ -1,0 +1,304 @@
+/* =========================================
+   VERIFY EMAIL / OTP PAGE
+   Theme: Dark Navy + Cyan + Glassmorphism
+   File: css/otp.css
+========================================= */
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------- PAGE BACKGROUND ---------- */
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #f8fafc;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(34, 211, 238, 0.13),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(8, 145, 178, 0.14),
+            transparent 35%
+        ),
+        #0b1120;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.login-container {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* ---------- GLASS CARD ---------- */
+.login-card {
+    width: 100%;
+    padding: 40px 35px;
+
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(34, 211, 238, 0.18);
+    border-radius: 20px;
+
+    box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.35),
+        0 0 30px rgba(34, 211, 238, 0.04);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    animation: cardAppear 0.5s ease;
+}
+
+/* ---------- HEADER ---------- */
+.login-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+/* CRM BRAND */
+.login-header h1 {
+    display: inline-block;
+    margin-bottom: 25px;
+
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    background: linear-gradient(
+        135deg,
+        #22d3ee,
+        #67e8f9
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* PAGE TITLE */
+.login-header h2 {
+    margin-bottom: 12px;
+
+    color: #f8fafc;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* DESCRIPTION */
+.login-header p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* ---------- FORM ---------- */
+form {
+    width: 100%;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 25px;
+}
+
+/* LABEL */
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* OTP INPUT */
+.form-group input {
+    display: block;
+    width: 100%;
+    height: 52px;
+    padding: 0 15px;
+
+    color: #f8fafc;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    text-align: center;
+
+    background: rgba(11, 17, 32, 0.85);
+    border: 1px solid #334155;
+    border-radius: 10px;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+}
+
+/* OTP PLACEHOLDER */
+.form-group input::placeholder {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* OTP INPUT FOCUS */
+.form-group input:focus {
+    background: rgba(15, 23, 42, 0.98);
+    border-color: #22d3ee;
+
+    box-shadow:
+        0 0 0 4px rgba(34, 211, 238, 0.12),
+        0 0 16px rgba(34, 211, 238, 0.05);
+}
+
+/* ---------- CYAN VERIFY BUTTON ---------- */
+.login-button {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    padding: 13px 18px;
+
+    color: #0b1120;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    background: linear-gradient(
+        135deg,
+        #0891b2,
+        #22d3ee
+    );
+
+    border: 1px solid rgba(103, 232, 249, 0.35);
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 20px rgba(34, 211, 238, 0.18);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        filter 0.2s ease;
+}
+
+/* BUTTON HOVER */
+.login-button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+
+    box-shadow:
+        0 12px 26px rgba(34, 211, 238, 0.28);
+}
+
+/* BUTTON ACTIVE */
+.login-button:active {
+    transform: translateY(0);
+}
+
+/* KEYBOARD FOCUS */
+.login-button:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+/* ---------- OTP INFORMATION ---------- */
+.register-link {
+    margin-top: 27px;
+    padding-top: 22px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+/* INFORMATION TEXT */
+.register-link p {
+    margin-bottom: 8px;
+
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* REMOVE EXTRA SPACE FROM LAST PARAGRAPH */
+.register-link p:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------- CARD ANIMATION ---------- */
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---------- TABLET AND MOBILE ---------- */
+@media (max-width: 480px) {
+    body {
+        padding: 16px;
+    }
+
+    .login-card {
+        padding: 32px 23px;
+        border-radius: 16px;
+    }
+
+    .login-header h1 {
+        font-size: 29px;
+        margin-bottom: 20px;
+    }
+
+    .login-header h2 {
+        font-size: 23px;
+    }
+
+    .login-header p {
+        font-size: 13px;
+    }
+
+    .form-group input {
+        height: 49px;
+        font-size: 18px;
+        letter-spacing: 5px;
+    }
+
+    .login-button {
+        min-height: 47px;
+    }
+}
+
+/* ---------- REDUCED MOTION ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
